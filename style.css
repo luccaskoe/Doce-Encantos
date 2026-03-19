@@ -1,0 +1,118 @@
+ body {
+   margin: 0;
+   font-family: Cookie, sans-serif;
+   background: #fff5f7c4;
+
+ }
+
+ header {
+   background: #fd4a6bb6;
+   color: white;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+ }
+
+ .cart{
+    display: flex;
+    margin-top: -43px;
+    justify-content: right;
+ }
+header h2, p{
+  color: black;
+  margin-bottom: 4px ;
+}
+
+ .status {
+   font-size: 16px;
+ }
+
+ .aberto {
+   color: rgb(5, 5, 5);
+ }
+
+ .fechado {
+   color: rgb(15, 15, 15);
+ }
+
+ .cart-btn {
+   background: white;
+   color: #ff4d6d;
+   padding: 8px 12px;
+   border-radius: 20px;
+   cursor: pointer;
+ }
+
+ .container {
+   padding: 15px;
+ }
+
+ .grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+   gap: 15px;
+ }
+
+ .card {
+   background: white;
+   border-radius: 12px;
+   padding: 10px;
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+ }
+
+ .card img {
+   width: 100%;
+   border-radius: 10px;
+ }
+
+ .card h3 {
+   margin: 10px 0 5px;
+ }
+
+ .card button {
+   background: #ff4d6d;
+   color: white;
+   border: none;
+   padding: 8px;
+   border-radius: 8px;
+   cursor: pointer;
+ }
+
+ .overlay {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background: rgba(0, 0, 0, 0.6);
+   display: none;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .cart-box {
+   background: white;
+   width: 90%;
+   max-height: 90%;
+   overflow: auto;
+   padding: 20px;
+   border-radius: 12px;
+ }
+
+button{
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  margin: 4px;
+  background: #ff4d6d;
+  cursor: pointer;
+}
+
+ input,
+ select,
+ textarea {
+   width: 100%;
+   margin: 5px 0;
+   padding: 8px;
+ }

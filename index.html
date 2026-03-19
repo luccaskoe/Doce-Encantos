@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doce Encanto - Cardápio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cookie&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <header>
+    <h2>🍰 Doce Encanto</h2>
+    <p> <i class="bi bi-geo-alt"></i> Centro Alvorada Cuiabá - MT </p>
+    <p id="statusLoja" class="status">Carregando...</p>
+    <div class="cart">
+      <div class="cart-btn" onclick="openCart()">🛒 (<span id="count">0</span>)</div>
+    </div>
+  </header>
+
+  <div class="container">
+    <p>Doceria artesanais a sua felicidade em forma de doce <i class="bi bi-chat-heart-fill"></i></p>
+
+    <div class="grid" id="products"></div>
+  </div>
+
+  <div class="overlay" id="cart">
+    <div class="cart-box">
+      <h3>Seu Pedido</h3>
+      <div id="cartItems"></div>
+      <h4>Total: R$ <span id="total">0</span></h4>
+
+      <label>Tipo de pedido:</label>
+      <select id="deliveryType" onchange="toggleAddress()">
+        <option value="retirada">Retirada</option>
+        <option value="entrega">Entrega</option>
+      </select>
+
+      <div id="addressFields" style="display:none;">
+        <input placeholder="Seu Nome" id="nome">
+        <input placeholder="Rua e número" id="rua">
+        <input placeholder="Bairro" id="bairro">
+      </div>
+
+      <label>Pagamento:</label>
+      <select id="payment">
+        <option>Pix</option>
+        <option>Cartão</option>
+        <option>Dinheiro</option>
+      </select>
+
+      <textarea placeholder="Observação: (troco, Horario de sua retirada, etc)" id="obs"></textarea>
+
+      <button onclick="sendWhats()">Enviar pedido</button>
+      <button onclick="closeCart()">Voltar as Compras</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
